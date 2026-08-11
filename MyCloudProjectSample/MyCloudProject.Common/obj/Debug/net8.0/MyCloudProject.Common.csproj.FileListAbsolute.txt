@@ -1,0 +1,13 @@
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/bin/Debug/net8.0/MyCloudProject.Common.deps.json
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/bin/Debug/net8.0/MyCloudProject.Common.dll
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/bin/Debug/net8.0/MyCloudProject.Common.pdb
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.csproj.AssemblyReference.cache
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.AssemblyInfoInputs.cache
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.AssemblyInfo.cs
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.csproj.CoreCompileInputs.cache
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.sourcelink.json
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.dll
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/refint/MyCloudProject.Common.dll
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/MyCloudProject.Common.pdb
+/Users/mallepallisneha/Desktop/SE_CC/se-cloud-2025-2026/Source/MyCloudProjectSample/MyCloudProject.Common/obj/Debug/net8.0/ref/MyCloudProject.Common.dll
